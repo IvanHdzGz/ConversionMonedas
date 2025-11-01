@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laboratorio 16 - Conversión de monedas</title>
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <h1>Laboratorio 16 - Conversión de monedas</h1>
+    <form id="form-conversion">
+      <label for="cantidad">
+        Convertir
+        <input
+          type="text"
+          name="cantidad"
+          id="cantidad"
+          placeholder="Ingresa la cantidad"
+          pattern="^\d+(\.\d{1,2})?$"
+          inputmode="decimal"
+          required
+        />
+        pesos a:
+      </label>
+
+      <label>
+        <input type="radio" name="moneda" value="USD" checked />
+        Dólar
+      </label>
+
+      <label>
+        <input type="radio" name="moneda" value="EURO" />
+        Euro
+      </label>
+
+      <label>
+        <input type="radio" name="moneda" value="JPY" />
+        Yen
+      </label>
+
+      <button type="submit">Convertir</button>
+    </form>
+
+    <div id="resultado"></div>
+  </body>
+</html>
